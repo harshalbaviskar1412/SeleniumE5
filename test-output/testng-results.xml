@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[is onStart]]>
+    </line>
+    <line>
+      <![CDATA[tc_002is onTestStart]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-12-16T18:28:17 IST" name="Default suite" finished-at="2025-12-16T18:28:40 IST" duration-ms="22279">
+    <groups>
+    </groups>
+    <test started-at="2025-12-16T18:28:17 IST" name="Default test" finished-at="2025-12-16T18:28:40 IST" duration-ms="22279">
+      <class name="functionalTesting.Login">
+        <test-method is-config="true" signature="precondition()[pri:0, instance:functionalTesting.Login@68e5eea7]" started-at="2025-12-16T18:28:18 IST" name="precondition" finished-at="2025-12-16T18:28:39 IST" duration-ms="20807" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- precondition -->
+        <test-method signature="tc_002()[pri:0, instance:functionalTesting.Login@68e5eea7]" started-at="2025-12-16T18:28:39 IST" name="tc_002" finished-at="2025-12-16T18:28:39 IST" duration-ms="758" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[tc_002is onTestStart]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- tc_002 -->
+        <test-method is-config="true" signature="postCondition()[pri:0, instance:functionalTesting.Login@68e5eea7]" started-at="2025-12-16T18:28:39 IST" name="postCondition" finished-at="2025-12-16T18:28:40 IST" duration-ms="310" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postCondition -->
+      </class> <!-- functionalTesting.Login -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
